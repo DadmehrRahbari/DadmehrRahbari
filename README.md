@@ -4,15 +4,15 @@ I build runtime assurance, industrial OT security, and privacy-first AI systems 
 
 ### 🚀 SILDA Platforms ([silda.eu](https://silda.eu/))
 
-#### 🛡️ [SILDA-HEAL](https://heal.silda.eu/)
-* Runtime monitoring, containment, and permission-based recovery for AI models, agents, and edge systems.
-* Designed for silent failures, boundary violations, and verifiable audit trails.
-* **Website:** [heal.silda.eu](https://heal.silda.eu/)
-
 #### 🏭 [SILDA-SHIELD](https://shield.silda.eu/)
 * Level 3.5 break-and-inspect mediation between IT and OT networks for manufacturing, energy, water, and oil & gas.
 * Features per-asset anomaly scoring, SHA-256 + Ed25519 forensic logging, shadow mode testing, and compliance alignment with NIST 800-82 R3, IEC 62443, and MITRE ATT&CK ICS v14].
 * **Website:** [shield.silda.eu](https://shield.silda.eu/)
+
+#### 🛡️ [SILDA-HEAL](https://heal.silda.eu/)
+* Runtime monitoring, containment, and permission-based recovery for AI models, agents, and edge systems.
+* Designed for silent failures, boundary violations, and verifiable audit trails.
+* **Website:** [heal.silda.eu](https://heal.silda.eu/)
 
 #### 📱 [SILDA-SENSE](https://sense.silda.eu/)
 * On-device safety and motion monitoring (falls, stillness, wandering, and check-ins) using **Unifying Contextual Weights** so raw sensor data stays on the phone.
