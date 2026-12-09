@@ -23,8 +23,8 @@ I build runtime assurance, industrial OT security, and privacy-first AI systems 
 
 ### 🔬 Research & Open Source
 
-* **[LLM Jailbreak Mitigation for Autonomous Vehicles](https://github.com/DadmehrRahbari/LLM_Jailbreak_Mitigation_Autonomous_Vehicles)** — Securing decision-making and language pipelines against prompt injection and adversarial inputs in safety-critical vehicle scenarios.
-* **[FDSH: Adaptive & Efficient Federated Distillation with Selective HE](https://github.com/DadmehrRahbari/FDSH)** — Published in *Expert Systems with Applications* (2025), combining selective homomorphic encryption, federated distillation, and energy-aware edge participation.
+* **[LLM Jailbreak Mitigation for Autonomous Vehicles](https://github.com/DadmehrRahbari/LLM_Jailbreak_Mitigation_Autonomous_Vehicles)**, Securing decision-making and language pipelines against prompt injection and adversarial inputs in safety-critical vehicle scenarios.
+* **[FDSH: Adaptive & Efficient Federated Distillation with Selective HE](https://github.com/DadmehrRahbari/FDSH)**, Published in *Expert Systems with Applications* (2025), combining selective homomorphic encryption, federated distillation, and energy-aware edge participation.
 * **Publications:** [Google Scholar](https://scholar.google.com/citations?user=5UYrTicAAAAJ&hl=en)
 
 ---
